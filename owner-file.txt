@@ -1,1 +1,4 @@
 file edited on owner's system
+
+
+same file is edited by the stranger by forking
